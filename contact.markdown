@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Resume
-permalink: /resume/
+title: Contact
+permalink: /contact/
 ---
 
 Front-end developer with experience building responsive, user-focused web applications using React, JavaScript, HTML, and CSS. Skilled in modern layout techniques such as Flexbox and Grid to create clean, dynamic interfaces. Background in full-stack fundamentals with Java, Spring Boot, Django, and MySQL, along with strong leadership and operational experience from management roles.
