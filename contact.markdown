@@ -6,7 +6,8 @@ permalink: /contact/
 
 You can reach me at
 
-[Contact Me](lfrederick220@gmail.com)
+[Email](lfrederick220@gmail.com)
 
+[LinkedIn](www.linkedin.com/in/luke--frederick)
 
 
