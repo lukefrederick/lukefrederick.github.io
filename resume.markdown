@@ -26,6 +26,7 @@ Education
 LaunchCode — Software Development Program
 B.S. Computer Science — College Name
 
+[Download My Resume (PDF)](Frederick, Luke - Resume.pdf)
 
 
 [jekyll-organization]: https://github.com/jekyll
