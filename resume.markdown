@@ -28,5 +28,4 @@ B.S. Computer Science — College Name
 
 
 
-
 [jekyll-organization]: https://github.com/jekyll
