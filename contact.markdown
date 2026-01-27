@@ -1,3 +1,5 @@
+<link href="index.css" rel="stylesheet">
+
 ---
 layout: page
 title: Contact
