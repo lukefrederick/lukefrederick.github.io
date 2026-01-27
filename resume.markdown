@@ -6,24 +6,24 @@ permalink: /resume/
 
 Front-end developer with experience building responsive, user-focused web applications using React, JavaScript, HTML, and CSS. Skilled in modern layout techniques such as Flexbox and Grid to create clean, dynamic interfaces. Background in full-stack fundamentals with Java, Spring Boot, Django, and MySQL, along with strong leadership and operational experience from management roles.
 
-Technical Skills
+###Technical Skills
 Languages: Java, JavaScript, C++, C
 Frameworks: React, Spring Boot, Django
 Tools: MySQL Workbench
 
-Projects
+###Projects
 JamJudge — LaunchCode Capstone Project
 Developed a responsive music review platform allowing users to browse charts and submit album reviews. Built core review functionality, implemented mobile-friendly layouts with CSS, and contributed to front-end architecture using React.
 
-Professional Experience
+###Professional Experience
 Shift Supervisor — Starbucks (July 2024–Present)
 Led daily operations for a team of baristas, managed cash handling and inventory, trained staff on performance standards, and ensured efficient café workflows.
 
-Administrative Assistant — WEG Industries
+###Administrative Assistant — WEG Industries
 Handled bookkeeping in QuickBooks, managed customer communications, supported inventory tracking, and assisted warehouse logistics.
 
-Education
+###Education
 LaunchCode — Software Development Program
-B.S. Computer Science — College Name
+B.S. Computer Science — University of Missouri - St. Louis
 
 [Download My Resume (PDF)](Frederick, Luke - Resume.pdf)
